@@ -1,0 +1,7 @@
+period,model,half_hours,mae,bias,mape_pct,peak_mae
+dev_2024,last_week,17568,2009.9,-25.9,7.7,1827.3
+dev_2024,median_4_weeks,17568,2042.4,-11.0,7.7,2187.8
+dev_2024,neso_mw,17568,620.7,-26.0,2.4,568.4
+test_2025,last_week,17520,2177.8,-42.1,8.4,1860.1
+test_2025,median_4_weeks,17520,2116.1,-21.8,8.1,2183.1
+test_2025,neso_mw,17520,678.7,14.0,2.7,594.0

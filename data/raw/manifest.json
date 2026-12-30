@@ -1,0 +1,47 @@
+{
+  "2023.csv": {
+    "url": "https://api.neso.energy/dataset/8f2fe0af-871c-488d-8bad-960426f24601/resource/bf5ab335-9b40-4ea4-b93a-ab4af7bce003/download/demanddata_2023.csv",
+    "sha256": "cb6f7b91dd6a5defbdd918e3db440b8e6cec5855ef18a8715bb8e294b50cfa23",
+    "bytes": 1732679,
+    "downloaded_utc": "2026-12-24T09:29:03+00:00",
+    "licence": "NESO Open Data Licence"
+  },
+  "2024.csv": {
+    "url": "https://api.neso.energy/dataset/8f2fe0af-871c-488d-8bad-960426f24601/resource/f6d02c0f-957b-48cb-82ee-09003f2ba759/download/demanddata_2024.csv",
+    "sha256": "fa7895b6e9ab5eb1b450949d969cb18ffeb6005359fc71c79c87e1c47e59cac6",
+    "bytes": 1809707,
+    "downloaded_utc": "2026-12-24T09:29:06+00:00",
+    "licence": "NESO Open Data Licence"
+  },
+  "2025.csv": {
+    "url": "https://api.neso.energy/dataset/8f2fe0af-871c-488d-8bad-960426f24601/resource/b2bde559-3455-4021-b179-dfe60c0337b0/download/demanddata_2025.csv",
+    "sha256": "8b8be946bbb084bc28fbf95a71fad0fceb5543b98e02755235130a42beaee4e0",
+    "bytes": 1869771,
+    "downloaded_utc": "2026-12-24T09:29:09+00:00",
+    "licence": "NESO Open Data Licence"
+  },
+  "neso_day_ahead.csv": {
+    "url": "https://www.neso.energy/data-portal/day-ahead-half-hourly-demand-forecast-performance",
+    "licence": "NESO Open Data Licence",
+    "sha256": "91a76f6cdd23b3978d985ec9301cb083aa8eec94299c0cbe89110ce5cf924e0e",
+    "rows": 52608,
+    "first": "2023-01-01",
+    "last": "2025-12-31"
+  },
+  "weather_forecast_48h.csv": {
+    "url": "https://open-meteo.com/en/docs/previous-runs-api",
+    "licence": "CC BY 4.0 (Open-Meteo)",
+    "sha256": "29b084fd19df001d770138184c47d31fe6088eddb9f507bcb8bb9dc4d3c48dd3",
+    "rows": 17064,
+    "first": "2024-01-21T00:00",
+    "last": "2025-12-31T23:00"
+  },
+  "bank_holidays_england_wales.csv": {
+    "url": "https://www.gov.uk/bank-holidays.json",
+    "licence": "Open Government Licence v3.0",
+    "sha256": "1aa1c073cb55a0b8829696817eee074cc210c40a84750dea195423fd880a8b77",
+    "rows": 25,
+    "first": "2023-01-02",
+    "last": "2025-12-26"
+  }
+}
