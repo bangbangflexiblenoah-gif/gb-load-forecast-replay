@@ -34,16 +34,16 @@ def main():
         tables.append(pd.concat({name: t}, names=["period", "model"]))
         month = res["date"].dt.month
         monthly = pd.DataFrame({c: (res[c] - res["mw"]).abs().groupby(month).mean() for c in cols})
-        monthly.to_csv(ROOT / "results" / f"monthly_{name}.csv", float_format="%.0f")
+        monthly.to_csv(ROOT / "results" / f"monthly_{name}.csv", float_format="%.0f", lineterminator="\n")
         day = pd.DataFrame({c: (res[c] - res["mw"]).abs().groupby(res["date"]).mean() for c in cols})
-        day.nlargest(10, "median_4_weeks").to_csv(ROOT / "results" / f"worst_days_{name}.csv", float_format="%.0f")
+        day.nlargest(10, "median_4_weeks").to_csv(ROOT / "results" / f"worst_days_{name}.csv", float_format="%.0f", lineterminator="\n")
         ax = monthly.plot(figsize=(8, 4), marker="o", ylabel="MAE (MW)", xlabel="Month", title=f"Day-ahead error by month, {name[-4:]}")
         ax.set_ylim(0)
         ax.figure.tight_layout()
         ax.figure.savefig(ROOT / "results" / f"monthly_{name}.png", dpi=150)
         plt.close(ax.figure)
     out = pd.concat(tables)
-    out.to_csv(ROOT / "results" / "scores.csv", float_format="%.1f")
+    out.to_csv(ROOT / "results" / "scores.csv", float_format="%.1f", lineterminator="\n")
     print(out.round(1).to_string())
 
 

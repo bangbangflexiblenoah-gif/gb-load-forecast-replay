@@ -52,15 +52,15 @@ def main():
         steps.append(score(r, list(GROUPS))["mae"].rename(name))
         if name != "dev_2024H2":
             e = pd.DataFrame({c: (r[c] - r["mw"]).abs() for c in names})
-            e.groupby(r["date"].dt.month).mean().to_csv(ROOT / "results" / f"learned_monthly_{name}.csv", float_format="%.0f")
+            e.groupby(r["date"].dt.month).mean().to_csv(ROOT / "results" / f"learned_monthly_{name}.csv", float_format="%.0f", lineterminator="\n")
             d = e.groupby(r["date"]).mean()
-            d.nlargest(10, "average").to_csv(ROOT / "results" / f"learned_worst_days_{name}.csv", float_format="%.0f")
+            d.nlargest(10, "average").to_csv(ROOT / "results" / f"learned_worst_days_{name}.csv", float_format="%.0f", lineterminator="\n")
             print(name, "days on which the average beats NESO:", int((d["average"] < d["neso_mw"]).sum()), "of", len(d))
     out, steps = pd.concat(scores), pd.concat(steps, axis=1)
     pd.concat(differences).sort_values(["utc", "model"]).to_csv(
-        ROOT / "results" / "baseline_alignment.csv", index=False)
-    out.to_csv(ROOT / "results" / "learned_scores.csv", float_format="%.1f")
-    steps.to_csv(ROOT / "results" / "value_of_information.csv", float_format="%.0f")
+        ROOT / "results" / "baseline_alignment.csv", index=False, lineterminator="\n")
+    out.to_csv(ROOT / "results" / "learned_scores.csv", float_format="%.1f", lineterminator="\n")
+    steps.to_csv(ROOT / "results" / "value_of_information.csv", float_format="%.0f", lineterminator="\n")
     print(out.round(1).to_string(), "\n\nMAE as information is added (ridge)\n", steps.round(0).to_string())
 
 
